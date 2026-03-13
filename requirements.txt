@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+scipy
+ultralytics
+opencv-python
+openpyxl
+tensorflow
+matplotlib
+seaborn
+pyswarm
+psutil
+pathlib
