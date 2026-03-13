@@ -31,11 +31,11 @@ This study presents a novel approach to training the LogNNet reservoir neural ne
 ## Reproducing Experiments
 
 ### 1. Clone the repository
-`git clone \<steel-defect-classification\>`  
-`cd \<steel-defect-classification\>`
+`git clone steel-defect-classification`  
+`cd steel-defect-classification`
 
 ### 2. Create and activate a Conda virtual environment with Python 3.11
-`conda create -n steel-defect-classification python=3.11 -y`
+`conda create -n steel-defect-classification python=3.11 -y`  
 `conda activate steel-defect-classification`
 
 ### 3. Install PyTorch (version for CUDA 12.8 or CPU)
